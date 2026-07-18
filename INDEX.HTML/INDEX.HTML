@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orient Equipment & Services - Location</title>
+    <style>
+        /* Centers everything perfectly on the screen */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        /* Card container styled cleanly in the center */
+        .map-card {
+            background: #ffffff;
+            padding: 24px;
+            border-radius: 16px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            max-width: 420px;
+            width: 90%;
+        }
+
+        .map-card h2 {
+            margin-top: 0;
+            margin-bottom: 8px;
+            color: #222;
+            font-size: 22px;
+        }
+
+        .map-card p {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        /* Image link container */
+        .map-link {
+            display: block;
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            text-decoration: none;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .map-link:hover {
+            transform: scale(1.02);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .map-link img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 10px;
+        }
+
+        /* Floating action banner on the image */
+        .map-link::after {
+            content: "Tap to Open Location 📍";
+            position: absolute;
+            bottom: 12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(0, 0, 0, 0.8);
+            color: #ffffff;
+            padding: 8px 16px;
+            font-size: 13px;
+            font-weight: bold;
+            border-radius: 20px;
+            white-space: nowrap;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="map-card">
+        <h2>Orient Equipment & Services</h2>
+        <p>Tap the image below to navigate straight to our office:</p>
+        
+        <!-- REPLACE THE href LINK BELOW WITH YOUR REAL GOOGLE MAPS LINK -->
+        <a href="https://maps.app.goo.gl/PxsZ9E5G5RvjVPw68" target="_blank" class="map-link">
+            <!-- REPLACE 'map-location.jpg' WITH YOUR ACTUAL IMAGE FILENAME -->
+            <img src="OES LOC.jpg" alt="Orient Equipment & Services Location Map">
+        </a>
+    </div>
+
+</body>
+</html>
